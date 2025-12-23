@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechCorp - Технологийн шийдэл</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        :root { --primary: #0d6efd; }
+        body { font-family: 'Segoe UI', sans-serif; }
+
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 120px 0;
+        }
+
+        .feature-card {
+            border-radius: 15px;
+            border: none;
+            transition: 0.3s;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .counter {
+            font-size: 3rem;
+            font-weight: bold;
+            color: var(--primary);
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold text-primary" href="#">
+            <i class="bi bi-cpu me-2"></i>TechCorp
+        </a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="nav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item"><a class="nav-link active" href="#">Нүүр</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Үйлчилгээ</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Төслүүд</a></li>
+                <li class="nav-item ms-lg-3">
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#loginModal">
+                        <i class="bi bi-box-arrow-in-right"></i> Нэвтрэх
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero text-center text-lg-start">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h1 class="display-4 fw-bold mb-4">
+                    Технологийн шийдлээр амжилтад хүрээрэй
+                </h1>
+                <p class="lead mb-4">
+                    Бид таны бизнесийн бүх хэрэгцээг шийдэх цогц технологийн шийдэл санал болгоно.
+                </p>
+                <a href="#" class="btn btn-light btn-lg me-2">Демо үзэх</a>
+                <a href="#" class="btn btn-outline-light btn-lg">Үнэгүй зөвлөгөө</a>
+            </div>
+
+            <div class="col-lg-6 text-center mt-4 mt-lg-0">
+                <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=600&q=80"
+                     class="img-fluid rounded shadow-lg">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Counters -->
+<section class="py-5">
+    <div class="container">
+        <div class="row text-center">
+            <div class="col-md-3"><div class="counter" data-count="150">0</div><p>Төсөл</p></div>
+            <div class="col-md-3"><div class="counter" data-count="98">0</div><p>Сэтгэл ханамж</p></div>
+            <div class="col-md-3"><div class="counter" data-count="50">0</div><p>Мэргэжилтэн</p></div>
+            <div class="col-md-3"><div class="counter" data-count="10">0</div><p>Жилийн туршлага</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white py-4 text-center">
+    <h5>TechCorp</h5>
+    <p>© 2024 TechCorp</p>
+</footer>
+
+<!-- LOGIN MODAL -->
+<div class="modal fade" id="loginModal">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Нэвтрэх</h5>
+                <button class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+                <form id="loginForm">
+                    <div class="mb-3">
+                        <label>Email</label>
+                        <input type="email" id="email" class="form-control" required>
+                    </div>
+                    <div class="mb-3">
+                        <label>Нууц үг</label>
+                        <input type="password" id="password" class="form-control" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">
+                        Нэвтрэх
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Counter JS -->
+<script>
+document.querySelectorAll(".counter").forEach(counter => {
+    const target = +counter.dataset.count;
+    let count = 0;
+    const step = target / 100;
+    const update = () => {
+        if (count < target) {
+            count += step;
+            counter.textContent = Math.ceil(count);
+            setTimeout(update, 20);
+        } else {
+            counter.textContent = target + "+";
+        }
+    };
+    update();
+});
+</script>
+
+<!-- LOGIN JS -->
+<script>
+document.getElementById("loginForm").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    const email = document.getElementById("email").value;
+    const pass = document.getElementById("password").value;
+
+    if(email === "admin@techcorp.mn" && pass === "123456"){
+        alert("Амжилттай нэвтэрлээ!");
+        location.reload();
+    } else {
+        alert("Email эсвэл нууц үг буруу!");
+    }
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechCorp | Бидний тухай</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+<style>
+    body { font-family: 'Segoe UI', sans-serif; }
+    .hero {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 100px 0;
+        text-align: center;
+    }
+    .section-title { margin-bottom: 50px; font-weight: 600; }
+    .team-card { transition: transform 0.3s, box-shadow 0.3s; border-radius: 10px; overflow: hidden; }
+    .team-card:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.2); }
+    .team-img { width: 100%; height: 250px; object-fit: cover; }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+<div class="container">
+<a class="navbar-brand fw-bold text-primary" href="index.html">
+<i class="bi bi-cpu me-2"></i> TechCorp
+</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navbarNav">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link active" href="about.html">Бидний тухай</a></li>
+<li class="nav-item"><a class="nav-link" href="services.html">Үйлчилгээ</a></li>
+<li class="nav-item"><a class="nav-link" href="portfolio.html">Төслүүд</a></li>
+<li class="nav-item"><a class="nav-link" href="contact.html">Холбогдох</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<h1 class="display-5 fw-bold">Бидний тухай</h1>
+<p class="lead">TechCorp нь 10+ жилийн туршлагатай технологийн шийдлийн мэргэжлийн компани юм.</p>
+</section>
+
+<!-- ABOUT US -->
+<section class="py-5">
+<div class="container">
+<h2 class="section-title text-center">Манай алсын хараа & зорилго</h2>
+<p class="text-center mb-5">Бид технологийн хүчээр бизнесүүдийг илүү үр ашигтай, орчин үеийн болгоход тусалдаг. Манай баг нь бүтээлч, чадварлаг, туршлагатай мэргэжилтнүүдээс бүрддэг.</p>
+
+<div class="row g-4">
+<div class="col-md-4 text-center">
+<i class="bi bi-lightbulb fs-1 text-primary mb-3"></i>
+<h5>Алсын хараа</h5>
+<p>Бизнесийг дижиталчлахад дэлхийн хэмжээнд тэргүүлэгч болох.</p>
+</div>
+<div class="col-md-4 text-center">
+<i class="bi bi-gear fs-1 text-primary mb-3"></i>
+<h5>Зорилго</h5>
+<p>Орчин үеийн технологийг ашиглан үр дүнтэй шийдлүүдийг бий болгох.</p>
+</div>
+<div class="col-md-4 text-center">
+<i class="bi bi-people fs-1 text-primary mb-3"></i>
+<h5>Баг</h5>
+<p>50+ чадварлаг мэргэжилтэн, хамтдаа амжилт бүтээдэг.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- TEAM PREVIEW -->
+<section class="py-5 bg-light">
+<div class="container">
+<h2 class="section-title text-center">Манай баг</h2>
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="card team-card">
+<img src="https://president.mn/en/wp-content/uploads/2023/07/Khurelsukh_GGR55665-Copy-scaled.jpg" class="team-img" alt="Team Member">
+<div class="card-body text-center">
+<h5 class="card-title">Бат-Эрдэнэ</h5>
+<p class="card-text">CEO</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card team-card">
+<img src="https://img.parliament.mn/300x400,sc,smnVxUcEErNfuXt7f12BeqjFgY9Ip6_XJZoWBpNHh_dk/files/9222ad2bde4f47c8b618311c8aa8701b?d=0" class="team-img" alt="Team Member">
+<div class="card-body text-center">
+<h5 class="card-title">Мөнх-Оргил</h5>
+<p class="card-text">CTO</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card team-card">
+<img src="https://img.parliament.mn/300x400,sc,s0B4stkNU9v1mx9NQLhO2cB-YRiTdHXJS3cLdYxCsDRM/files/838b83670df243d2b3946c412d4b9269?d=0" class="team-img" alt="Team Member">
+<div class="card-body text-center">
+<h5 class="card-title">Энхтуяа</h5>
+<p class="card-text">Project Manager</p>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center py-3">
+<p>© 2024 TechCorp. Бүх эрх хуулиар хамгаалагдсан.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
